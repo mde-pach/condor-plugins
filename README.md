@@ -31,7 +31,7 @@ decorated_by = ["pydantic.field_validator"]
 | `fields_used` | attributes of classes matching any of `decorated_by`, `inherits` or `names`, and of their subclasses: `annotated` (`x: int`, the default), `assigned` (`X = 1`), `calls` (assigned a call, `name = models.CharField()`) or `all`, given as `fields`; `attributes` limits the rule to these names (a framework's options) |
 | `parameters_used` | the parameters of functions matching `decorated_by`, `names`, `in_classes_inheriting` or `in_classes_based_on`; every selector given must match |
 | `injected_by_name` | providers (fixtures) requested through consumers' parameter names, a decorator keyword, or calls such as `usefixtures` |
-| `variables_used` | module and class variables with these `names` (`pytestmark`), in files that import the library; with `modules`, the module-level variables with these `names` in these modules (Django settings), whether or not they import the library |
+| `variables_used` | module and class variables with these `names` (`pytestmark`), in files that import the library; with `modules`, the module-level variables with these `names` in these modules (Django settings, `urlpatterns` in URLconfs), whether or not they import the library |
 
 `in_classes_inheriting` follows the class hierarchy across the project;
 `in_classes_based_on` only looks at a class's own bases (a `Protocol` is a
